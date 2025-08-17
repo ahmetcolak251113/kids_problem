@@ -1,0 +1,29 @@
+{
+  "id": "aac07c43-eb61-45c2-bb3c-aa521fcf7f7c",
+  "title": "2 + 2 kaç eder?",
+  "created_at": 1755431775.969347,
+  "updated_at": 1755433634.102728,
+  "messages": [
+    {
+      "role": "user",
+      "content": "2 + 2 kaç eder?"
+    },
+    {
+      "role": "assistant",
+      "content": "Merhaba!\n\n2 + 2'nin kaç ettiğini merak ediyorsun, değil mi? Bu çok temel bir matematik işlemi ve cevabı oldukça basit: 2 + 2 = 4 eder.\n\n**Hikaye:**\nDiyelim ki iki tane elman var. Sonra arkadaşın sana iki elma daha verdi. Şimdi toplam kaç elman oldu? İki elma + iki elma = dört elma!\n\nUmarım bu açıklama yardımcı olmuştur. Başka matematik soruların olursa çekinme sormaya! 😊\n"
+    },
+    {
+      "role": "user",
+      "content": "2 + 3 = ?"
+    },
+    {
+      "role": "assistant",
+      "content": "Merhaba!\n\n2 + 3 işleminin sonucunu merak ediyorsun, değil mi? Hemen bakalım: 2 + 3 = 5 eder.\n\n**Hikaye:**\nDüşün ki iki tane oyuncak araban var. Sonra baban sana üç tane daha oyuncak araba aldı. Şimdi toplam kaç tane oyuncak araban oldu? İki araba + üç araba = beş araba!\n\nUmarım bu açıklama işine yaramıştır. Başka soruların varsa, lütfen sormaktan çekinme! 😊\n"
+    },
+    {
+      "role": "assistant",
+      "content": "📷 Hikâye görselleştirildi.",
+      "image_path": "data/images/4e78c9963f934cda8032206e58c2b46c.png"
+    }
+  ]
+}
