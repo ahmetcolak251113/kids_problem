@@ -4,7 +4,7 @@ import streamlit as st
 from dotenv import load_dotenv
 from kids_agent_core import run_chat_step, KIDS_SYSTEM_PROMPT
 from storage.sessions import list_sessions, create_session, load_session, save_session, delete_session
-from services.image_gen import generate_image_sync  # <-- yeni
+from services.image_gen import generate_image_sync  
 
 st.set_page_config(page_title="Hikâyeli Öğrenme Asistanı", layout="wide")
 st.title("📚 Hikâyeli Öğrenme Asistanı")
